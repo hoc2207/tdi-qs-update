@@ -1,1 +1,2 @@
 1.1.0
+https://raw.githubusercontent.com/hoc2207/tdi-qs-update/main/Cai%20dat%20TDI.exe
