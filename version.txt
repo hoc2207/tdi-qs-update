@@ -1,5 +1,6 @@
-1.5.4
+1.5.5
 https://raw.githubusercontent.com/hoc2207/tdi-qs-update/main/Cai%20dat%20TDI.exe
+1.5.5=https://raw.githubusercontent.com/hoc2207/tdi-qs-update/main/Cai%20dat%20TDI%201.5.5.exe
 1.5.4=https://raw.githubusercontent.com/hoc2207/tdi-qs-update/main/Cai%20dat%20TDI%201.5.4.exe
 1.5.3=https://raw.githubusercontent.com/hoc2207/tdi-qs-update/main/Cai%20dat%20TDI%201.5.3.exe
 1.5.2=https://raw.githubusercontent.com/hoc2207/tdi-qs-update/main/Cai%20dat%20TDI%201.5.2.exe
